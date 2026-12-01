@@ -136,6 +136,7 @@ TT-Sprint11-Project/
 ├── README.md
 ├── README.pt-BR.md
 ├── .gitignore
+├── environment.yml
 ├── assets/
 │   └── figures/
 │       ├── knn_cv_f1.en.png
